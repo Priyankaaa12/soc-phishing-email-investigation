@@ -14,7 +14,7 @@ A hands-on Tier-1 SOC defensive investigation (**Phishing Analysis 2** on Blue T
 ### 1. Email Metadata & Spoofing Triage
 - **Impersonated Brand:** Amazon
 - **Subject Line:** `Your Account has been locked`
-- **Spoofed Sending Address:** `amazon@zyevantoby[.]cn`![Uploading blue team.png…]()
+- **Spoofed Sending Address:** `amazon@zyevantoby[.]cn`
 
 - **Target Recipient:** `saintington73@outlook[.]com`
 - **Date & Timestamp:** `Wed, 14 Jul 2021 01:40:32 +0900`
@@ -36,4 +36,5 @@ A hands-on Tier-1 SOC defensive investigation (**Phishing Analysis 2** on Blue T
 ---
 
 ## Lab Completion Verification
-*(Drag and drop your BTLO "Phishing Analysis 2" completion screenshot right below this line)*
+<img width="638" height="436" alt="blue team" src="https://github.com/user-attachments/assets/b0b5bb3d-1a00-45ef-a512-23fb556eb701" />
+
